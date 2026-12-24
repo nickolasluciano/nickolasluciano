@@ -1,4 +1,4 @@
-# Nickolas "Tito" Luciano
+# Nickolas Tito
 
 **Empresário digital e dev sênior.** Construo produtos de IA que vendem, atendem e operam sozinhos.
 
@@ -6,7 +6,7 @@ Formado em Ciência da Computação (UNG). Comecei no front-end; hoje cuido do p
 
 ---
 
-### O que eu construo
+### Projetos
 
 - 🎬 **Meu Postador**: manda 1 vídeo no WhatsApp e ele publica de uma vez no Instagram, TikTok, YouTube, Facebook, Telegram, Threads e X, na qualidade original. Meu projeto pessoal.
 - 🤖 **Assistentes de IA no WhatsApp e no Signal**: escutam as conversas, entendem o pedido, pedem aprovação e respondem como gente.
