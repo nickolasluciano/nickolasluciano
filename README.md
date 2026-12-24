@@ -1,16 +1,45 @@
-## 👋 Hi there
-I'm a 21-year-old graduate in Computer Science from UNG University. I'm seeking my first opportunity as a front-end developer. I have strong technical skills, work well in teams, and possess exceptional learning abilities. I am committed to contributing to the success of the project.
+# Nickolas "Tito" Luciano
 
-## 🚀 Expertise
-As a front-end technology student, I possess expertise in web development and user interface design. I have a strong understanding of HTML, CSS, and JavaScript, and I'm skilled in creating responsive and visually appealing websites. With a passion for staying up-to-date with the latest trends and technologies, I continuously enhance my skills to deliver exceptional user experiences. I'm adept at collaborating with teams, problem-solving, and delivering projects within deadlines. I strive for excellence in every aspect of my work and am eager to contribute to innovative and impactful projects.
+**Empresário digital e dev sênior.** Construo produtos de IA que vendem, atendem e operam sozinhos.
 
-## Technologies that study
-![My Skills](https://skillicons.dev/icons?i=js,html,css,bootstrap,python,django,github,git,vscode,ps,pr,figma,wordpress,vercel&perline=7)
+Formado em Ciência da Computação (UNG). Comecei no front-end; hoje cuido do produto inteiro, do servidor ao WhatsApp do cliente.
 
-### Social Media
-[![My Skills](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/nickolasluciano/) [![My Skills](https://skillicons.dev/icons?i=instagram)](https://www.instagram.com/nickolasluciano/) [![My Skills](https://skillicons.dev/icons?i=twitter)](https://twitter.com/nickoluciano) <a href="https://steamcommunity.com/id/nickolasluciano/"><img src="https://img.icons8.com/?size=512&id=rgtAhvLpOspi&format=png" alt="Steam" width="50px"></a>
+---
 
-### 📊 GitHub Stats:
-![](https://github-readme-stats-wheat-two-53.vercel.app/api/top-langs/?username=nickolasluciano&theme=neon&hide_border=false&include_all_commits=false&count_private=false&layout=compact) 
+### O que eu construo
 
-<img src="https://github-readme-stats-wheat-two-53.vercel.app/api?username=nickolasluciano&theme=neon&hide_border=false&include_all_commits=false&count_private=false"  width="364px" />
+- 🎬 **Meu Postador**: manda 1 vídeo no WhatsApp e ele publica de uma vez no Instagram, TikTok, YouTube, Facebook, Telegram, Threads e X, na qualidade original. Meu projeto pessoal.
+- 🤖 **Assistentes de IA no WhatsApp e no Signal**: escutam as conversas, entendem o pedido, pedem aprovação e respondem como gente.
+- 💬 **Closi Chat**: SaaS de atendimento e vendas com IA treinada no tom de cada negócio.
+- 💈 **Legacy Barber**: app de gestão para redes de barbearias, com agenda, planos, Pix, comissões e disparos por WhatsApp em várias unidades.
+- 📈 **Automação de marketing e afiliados**: bots de Telegram e WhatsApp, links rastreados, funis e painéis.
+- 🧠 **Times de agentes de IA**: em cada projeto, um agente planeja, outros implementam e um auditor revisa e testa antes de qualquer deploy.
+
+### Em números (2026)
+
+| | |
+|---|---|
+| Projetos em produção | 10+ |
+| Commits no ano | 3.500+ |
+| Testes automatizados | 6.000+ |
+| Agentes de IA no time | 30+ |
+
+### Stack
+
+![Stack](https://skillicons.dev/icons?i=ts,nodejs,react,nextjs,python,postgres,sqlite,docker,cloudflare,linux,git,github&perline=12)
+
+TypeScript · Node.js · React/Next.js · Python · PostgreSQL · SQLite · Docker · Cloudflare · Claude API · WhatsApp/Baileys · Telegram Bots · VPS (Hetzner)
+
+### Como eu trabalho
+
+1. **Spec antes de código.** Cada projeto tem regras escritas que os agentes leem sempre.
+2. **Ninguém sobe sozinho.** Plano → implementação → revisão com testes → deploy com aprovação.
+3. **Sempre dá pra voltar.** Backup e rollback antes de mexer em produção.
+
+### Onde tudo começou
+
+Os repositórios de 2023 aqui embaixo são do meu começo, ainda na faculdade, aprendendo front-end com landing pages e projetos de estudo. Deixei de propósito.
+
+### Contato
+
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/nickolasluciano/) [![Instagram](https://skillicons.dev/icons?i=instagram)](https://www.instagram.com/nickolasluciano/)
